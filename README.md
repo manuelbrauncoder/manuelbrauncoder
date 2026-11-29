@@ -10,7 +10,7 @@
 
 <p>🔭 Currently building <b>Vyte</b>, an event and invitation app: plan the guest list together, send personal invites by link or QR code and let guests upload their photos after the party.</p>
 
-<p>👉 More about me and my projects: <a href="https://manuel-braun.net/"><b>manuel-braun.net</b></a></p>
+<p>👉 More about me and my projects: <a href="https://manuel-braun.net/?ref=github-profile"><b>manuel-braun.net</b></a></p>
 
 <br/>
 
